@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="260" viewBox="0 0 640 260" role="img" aria-label="Ilustração de evolução profissional em desenvolvimento web">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#071a26"/>
+      <stop offset="100%" stop-color="#0d2e42"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#1472b7"/>
+      <stop offset="100%" stop-color="#33a8db"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="260" rx="16" fill="url(#bg)" stroke="#33a8db" stroke-opacity="0.35"/>
+  <rect x="60" y="48" width="220" height="164" rx="10" fill="#041019" stroke="#33a8db" stroke-opacity="0.5"/>
+  <circle cx="84" cy="68" r="5" fill="#ff5f56"/>
+  <circle cx="100" cy="68" r="5" fill="#ffbd2e"/>
+  <circle cx="116" cy="68" r="5" fill="#27c93f"/>
+  <rect x="82" y="92" width="120" height="10" rx="5" fill="#33a8db" opacity="0.8"/>
+  <rect x="82" y="114" width="165" height="8" rx="4" fill="#33a8db" opacity="0.45"/>
+  <rect x="82" y="132" width="140" height="8" rx="4" fill="#33a8db" opacity="0.45"/>
+  <rect x="82" y="156" width="90" height="28" rx="6" fill="url(#bar)"/>
+
+  <rect x="330" y="156" width="44" height="56" rx="6" fill="url(#bar)" opacity="0.65"/>
+  <rect x="392" y="124" width="44" height="88" rx="6" fill="url(#bar)" opacity="0.8"/>
+  <rect x="454" y="92" width="44" height="120" rx="6" fill="url(#bar)" opacity="0.92"/>
+  <rect x="516" y="56" width="44" height="156" rx="6" fill="url(#bar)"/>
+  <path d="M352 142 L414 108 L476 76 L538 42" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="538" cy="42" r="6" fill="#33a8db" stroke="#ffffff" stroke-width="2"/>
+</svg>

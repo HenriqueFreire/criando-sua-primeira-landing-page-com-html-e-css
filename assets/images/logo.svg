@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-label="Emblema Trilha de CSS">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#33a8db"/>
+      <stop offset="100%" stop-color="#1472b7"/>
+    </linearGradient>
+  </defs>
+  <circle cx="80" cy="80" r="74" fill="rgba(5,19,29,0.85)" stroke="url(#g)" stroke-width="5"/>
+  <path d="M52 44 H108 L103 102 L80 116 L57 102 Z" fill="none" stroke="url(#g)" stroke-width="5" stroke-linejoin="round"/>
+  <text x="80" y="92" font-family="Arial, sans-serif" font-size="28" font-weight="900" text-anchor="middle" fill="#ffffff">CSS</text>
+</svg>
